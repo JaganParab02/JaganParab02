@@ -1,36 +1,82 @@
-<!-- ============================================================= -->
-<!--   GITHUB PROFILE README — JaganParab02  |  ENHANCED v2       -->
-<!-- ============================================================= -->
-
 <div align="center">
 
-<!-- ══ ANIMATED CAPSULE HEADER ══════════════════════════════════ -->
-<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=0,2,2,5,30&height=220&section=header&text=Jagan%20Parab&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=AI%20Engineer%20%E2%80%A2%20Full-Stack%20Dev%20%E2%80%A2%20Hackathon%20Finalist&descAlignY=62&descSize=18&descColor=a5f3fc&stroke=58A6FF&strokeWidth=2" width="100%"/>
+# Jagan Parab
 
-<!-- ══ TYPING ANIMATION ══════════════════════════════════════════ -->
-<br/>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=800&color=58A6FF&center=true&vCenter=true&repeat=true&width=750&lines=National%20Hackathon%20Finalist%20%7C%20Scaler%20x%20Meta%20x%20HuggingFace%202026;Building%20RAG%20Pipelines%2C%20RL%20Environments%20and%20LLM%20Systems;FastAPI%20%7C%20React%20%7C%20Django%20%7C%20SPFx%20%7C%20PyTorch%20%7C%20LangChain;B.E.%20Computer%20Engineering%20%40%20AITD%2C%20Goa%20-%20Class%20of%202027;FYP%3A%20PredictaCare%20-%20Federated%20Learning%20Healthcare%20AI;Building%20Real%20Things.%20Shipping%20Fast.%20Documenting%20Everything." alt="Typing SVG" />
+**Software Engineer · Backend Engineering · Cloud · Applied AI**
 
-<br/><br/>
+Computer Engineering, Class of 2027 · Goa, India
 
-<!-- ══ SOCIAL BADGES ════════════════════════════════════════════ -->
-<a href="https://linkedin.com/in/jagan-parab">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://huggingface.co/jaganparab02">
-  <img src="https://img.shields.io/badge/🤗_HuggingFace-jaganparab02-FFD21E?style=for-the-badge"/>
-</a>
-&nbsp;
-<img src="https://komarev.com/ghpvc/?username=JaganParab02&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS"/>
-&nbsp;
-<img src="https://img.shields.io/github/followers/JaganParab02?style=for-the-badge&logo=github&label=Followers&color=1f6feb"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jagan-parab/)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Projects-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/jaganparab02)
 
-<br/><br/>
-
-<!-- ══ ANIMATED DIVIDER ══════════════════════════════════════════ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+**2× National Hackathon Finalist | Open to full-time SDE roles from July 2027**
 
 </div>
 
 ---
+
+## About me
+
+I'm a Computer Engineering student at Agnel Institute of Technology and Design, with software development experience since 2022, including a full-time Junior Software Developer role and three technical internships.
+
+I build backend services, enterprise applications, cloud-integrated platforms, and AI-powered systems. My interests include multi-tenant architecture, secure APIs, asynchronous communication, retrieval-augmented generation, and building maintainable software that solves real problems.
+
+- **Backend:** REST APIs, authentication, authorization, configurable workflows, and database design.
+- **Cloud:** Cross-account AWS automation, serverless workflows, and containerized applications.
+- **Applied AI:** LLM applications, RAG, agent orchestration, and reinforcement learning experiments.
+
+## Selected projects
+
+| Project | Engineering highlights |
+| :--- | :--- |
+| **[BackupPilot](https://github.com/JaganParab02/BackupPilot)** | Co-developed a multi-tenant AWS backup orchestration platform with cross-account STS access, EventBridge scheduling, Lambda workers, and tenant-specific Aurora PostgreSQL connections. <br> `Next.js` · `TypeScript` · `AWS` · `Prisma` |
+| **[DeskBuddy](https://github.com/JaganParab02/DESK-BUDDY)** | Ongoing AI desktop assistant with authenticated device connections, asynchronous WebSocket communication, request correlation, and validated LLM-generated commands. <br> `Python` · `FastAPI` · `WebSockets` · `SQLite` |
+| **[FinSense](https://github.com/JaganParab02/MODEL_TRAINING_FINSENSE)** | Hackathon-finalist financial simulation environment featuring custom rewards, stochastic expenses, multi-agent simulation, episode memory, and experimental SFT/GRPO pipelines. <br> `Python` · `OpenEnv` · `LoRA` · `SQLite` |
+| **[SamaSocial AI](https://github.com/JaganParab02/SamaSocial-AI)** | Conversational RAG and curriculum-planning platform with multi-source document ingestion, semantic retrieval, structured LLM responses, and streaming. <br> `FastAPI` · `React` · `Qdrant` · `Supabase` · `Docker` |
+| **[CodeSentry](https://github.com/JaganParab02/codesentry)** | Agentic code-analysis platform with security, performance, and fix agents, SSE streaming, and AMD GPU migration advisory components. <br> `Python` · `FastAPI` · `React` · `vLLM` |
+| **[CRM Kilowatt](https://github.com/JaganParab02/CRM---Kilowatt)** | AI-assisted CRM with purchase-history analysis, customer retention recommendations, personalized email drafting, and rule-based fallbacks. <br> `Next.js` · `Supabase` · `Groq` · `WooCommerce` |
+
+[Explore all repositories →](https://github.com/JaganParab02?tab=repositories)
+
+## Professional experience
+
+| Organization & role | Period | Focus |
+| :--- | :--- | :--- |
+| **Demerg Systems** · Software Engineer Intern | Aug – Oct 2026 | Multi-tenant procurement backend, JWT authentication, configurable approval workflows |
+| **LeMiCi IQ** · Full-Stack Developer Intern | Feb – Aug 2026 | SharePoint HR applications, SPFx, React, Power Platform automation |
+| **Demerg Systems** · Junior Software Developer | Jun 2023 – Jul 2024 | Enterprise backend systems, BBPS API integration, SQL, deployment and production support |
+| **Infipre IT Services** · Software Developer Intern | Jun – Aug 2022 | Full-stack examination management, automated scoring, relational databases |
+
+## Technology stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | Python, JavaScript, TypeScript, PHP, Java, SQL, Bash |
+| **Backend** | FastAPI, Node.js, Express, Flask, Django, CodeIgniter, REST, WebSockets |
+| **Frontend** | React, Next.js, HTML, CSS |
+| **Databases & retrieval** | MySQL, PostgreSQL, MongoDB, SQLite, Qdrant, FAISS, Prisma |
+| **Cloud & DevOps** | AWS Lambda, EC2/EBS, STS, IAM, EventBridge, CloudFormation, Cognito, Docker, Linux, Git |
+| **AI engineering** | LLMs, RAG, Ollama, Groq, Hugging Face, Sentence Transformers, agentic AI, reinforcement learning |
+| **Enterprise** | SharePoint Online, SPFx, Power Apps, Power Automate |
+
+## Achievements
+
+- **National Finalist — Scaler × Meta × Hugging Face × OpenEnv Hackathon 2026** · FinSense
+- **National Finalist — Odoo Hackathon 2026** · EcoSphere
+- **First Place — Infipre Internal Portfolio Competition**
+
+## Currently focusing on
+
+- Strengthening data structures, algorithms, core CS fundamentals, and system design.
+- Improving the reliability, security, and scalability of backend and AI applications.
+- Preparing for Software Development Engineer, Backend Engineer, and applied AI engineering opportunities from July 2027.
+
+---
+
+<div align="center">
+
+**Let's connect.**
+
+[LinkedIn](https://www.linkedin.com/in/jagan-parab/) · [Hugging Face](https://huggingface.co/jaganparab02) · [GitHub repositories](https://github.com/JaganParab02?tab=repositories)
+
+</div>
